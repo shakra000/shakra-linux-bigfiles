@@ -5,22 +5,22 @@
   var $ = function (id) { return document.getElementById(id); };
 
   var sample = [
-    '12G\t/home/majeda/Videos',
-    '9.4G\t/home/majeda/Videos/raw-footage',
-    '6.1G\t/home/majeda/Downloads',
-    '4.8G\t/home/majeda/Videos/raw-footage/shorts-2026-11.mp4',
-    '3.2G\t/home/majeda/.local/share/containers',
-    '2.6G\t/home/majeda/Downloads/ubuntu-24.04.iso',
-    '1.9G\t/home/majeda/Pictures',
-    '1.4G\t/home/majeda/Videos/raw-footage/lesson-recording.mov',
-    '860M\t/home/majeda/.cache',
-    '740M\t/home/majeda/.cache/pip',
-    '512M\t/home/majeda/projects/shakra-linux-bigfiles',
-    '380M\t/home/majeda/Downloads/photos-backup.zip',
-    '220M\t/home/majeda/.local/share/containers/storage',
-    '96M\t/home/majeda/Documents',
-    '44M\t/home/majeda/Documents/cv-final.pdf',
-    '12M\t/home/majeda/notes.txt'
+    '12G\t/home/nour/Videos',
+    '9.4G\t/home/nour/Videos/raw-footage',
+    '6.1G\t/home/nour/Downloads',
+    '4.8G\t/home/nour/Videos/raw-footage/shorts-2026-11.mp4',
+    '3.2G\t/home/nour/.local/share/containers',
+    '2.6G\t/home/nour/Downloads/ubuntu-24.04.iso',
+    '1.9G\t/home/nour/Pictures',
+    '1.4G\t/home/nour/Videos/raw-footage/lesson-recording.mov',
+    '860M\t/home/nour/.cache',
+    '740M\t/home/nour/.cache/pip',
+    '512M\t/home/nour/projects/shakra-linux-bigfiles',
+    '380M\t/home/nour/Downloads/photos-backup.zip',
+    '220M\t/home/nour/.local/share/containers/storage',
+    '96M\t/home/nour/Documents',
+    '44M\t/home/nour/Documents/cv-final.pdf',
+    '12M\t/home/nour/notes.txt'
   ].join('\n');
 
   function esc(value) {
