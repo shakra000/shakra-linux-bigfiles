@@ -265,14 +265,19 @@ footer a { color: var(--text); }
 }
 
 @media print {
-  @page { size: A4; margin: 14mm; }
-  html, body { background: #fff !important; color: #000 !important; min-height: 0 !important; }
-  .bg, header.top, footer, .input-col, .cli, .note { display: none !important; }
-  main { max-width: none; padding: 0; }
-  h1, .lede { display: none; }
-  .layout { display: block; margin: 0 !important; }
-  .card { border: 0; background: #fff; padding: 0; margin: 0 !important; }
-  .rows { margin-top: 4px; }
-  .summary, .path, .size, .rank { color: #000 !important; }
-  .row { border-bottom: 1px solid #ddd; }
+  @page { size: A4; margin: 0; }
+  html, body { background: #fff !important; color: #000 !important; min-height: 0 !important; overflow: visible !important; }
+  body > *:not(main) { display: none !important; }
+  main { max-width: none !important; width: auto !important; margin: 0 !important; padding: 0 !important; }
+  h1, .lede, .input-col, .cli, .note, .bg { display: none !important; }
+  .layout { display: block !important; margin: 0 !important; gap: 0 !important; }
+  .result-col, .card { border: 0 !important; background: #fff !important; box-shadow: none !important; padding: 14mm !important; margin: 0 !important; border-radius: 0 !important; min-height: 100vh; }
+  .result-head { margin: 0 0 6px !important; }
+  .rows { margin-top: 0 !important; }
+  .row { border-bottom: 1px solid #ddd !important; }
+  .bar { display: none !important; }
+  .summary, .path, .size, .rank, h2 { color: #000 !important; }
+  h2 { letter-spacing: 0.08em; }
+  body { background: #ffffff !important; }
+  html { background: #ffffff !important; }
 }
