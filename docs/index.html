@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>What is eating your disk? · Shakra</title>
-<meta name="description" content="Paste the output of du -a and see what is really taking the space on your disk, biggest first. Free, no account, nothing leaves your browser.">
+<meta name="description" content="Paste the output of du -a and see what is really taking the space on your disk, biggest first. Free, no account, no cookies, no personal data.">
 <meta name="color-scheme" content="dark">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23070a10'/%3E%3Cpath d='M11 8h11l-4 8 4 8H11l4-8z' fill='%23ff2f4d'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="styles.css">
@@ -83,11 +83,24 @@
 </main>
 
 <footer>
-  <p>Built by <a href="https://shakrama.blogspot.com/">Shakra</a> · MIT licence · No tracking, no network calls.
+  <p>Built by <a href="https://shakrama.blogspot.com/">Shakra</a> · MIT licence · No cookies, no personal data. Visits: <span id="visits">&mdash;</span>.
      <span class="foot-links"><a href="https://shakrama.blogspot.com/">Blog</a> · <a href="https://github.com/shakra000">GitHub</a> · <a href="https://www.youtube.com/@Shakra_2200">YouTube</a></span></p>
 </footer>
 
 <script src="bigfiles.js"></script>
 <script src="app.js"></script>
+
+<script>
+/* Visit counter: one number per page, no cookies, no personal data.
+   It only asks a small public counter service for this page's count. */
+(function () {
+  var el = document.getElementById("visits");
+  if (!el || !window.fetch) return;
+  fetch("https://abacus.jasoncameron.dev/hit/shakra-tools/shakra-linux-bigfiles", { cache: "no-store" })
+    .then(function (r) { return r.json(); })
+    .then(function (data) { if (data && typeof data.value === "number") el.textContent = data.value; })
+    .catch(function () {});
+})();
+</script>
 </body>
 </html>
