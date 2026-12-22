@@ -1,4 +1,8 @@
-# What is eating your disk?
+# bigfiles — the biggest files on a Linux disk
+
+Rank the biggest files and folders on a disk, biggest first, and find the big files nobody opened for months.
+
+Live page: **https://shakra000.github.io/shakra-linux-bigfiles/**
 
 > **بالعربية:** أداة تقرأ قرصك وترتّب الأكبر أولاً: أكبر الملفات والمجلدات، والملفات الكبيرة اللي ما حدا فتحها من شهور — ومعها صفحة تلصق فيها نتيجة `du` وتشوف الترتيب بلا تثبيت.
 
